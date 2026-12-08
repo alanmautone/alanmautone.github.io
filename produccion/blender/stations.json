@@ -1,0 +1,11 @@
+{
+  "_leeme": "Una estación por proyecto, en fila sobre el eje X. Para sumar un proyecto: agregar una estación acá, volver a armar portfolio.blend y sumar sus tomas en film.json.",
+  "stations": [
+    { "id": "vertice", "at": [0, 0, 0], "rot": 0, "phone": true },
+    { "id": "barber", "at": [1.05, 0.3, 0], "rot": -8 }
+  ],
+  "horizon": { "x": [-4, 6], "y": 2.0, "z": 0.5, "thick": 0.008, "strength": 0.45 },
+  "pool": { "size": 1.6, "energy": 14, "z": 1.2 },
+  "floor": { "rough": [0.3, 0.55], "spec": [0.16, 0.0] },
+  "fondo": 0.7
+}

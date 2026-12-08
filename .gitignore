@@ -1,0 +1,4 @@
+site/node_modules/
+produccion/work/
+# los cuadros de la película se generan con produccion/make-assets.mjs; la copia publicada está en docs/film
+site/public/film/

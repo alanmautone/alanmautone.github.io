@@ -1,0 +1,382 @@
+{
+ "_leeme": "Película del portfolio (la recorre el scroll). i = cuadro de la película. aim: s=[u,v] punto de la pantalla de la estación st; phone=[u,v] del teléfono; at=[x,y,z]; mix=[a,b,t]. Las claves con texto al costado dejan libre el 40 % izquierdo (shift_x negativo). Si cambian los tiempos, actualizar data-from/data-to en site/index.html.",
+ "frames": 700,
+ "lens": 50,
+ "scene_map": [
+  [
+   0,
+   760
+  ],
+  [
+   340,
+   1100
+  ]
+ ],
+ "horizon": [
+  [
+   0,
+   0.1
+  ]
+ ],
+ "stations": {
+  "vertice": {
+   "screens": [
+    {
+     "i": 0,
+     "img": "../screens/vertice_editor.png"
+    },
+    {
+     "i": 192,
+     "img": "../screens/vertice_efectos.png",
+     "fade": 14
+    },
+    {
+     "i": 236,
+     "img": "../screens/vertice_voz.png",
+     "fade": 14
+    },
+    {
+     "i": 266,
+     "img": "../screens/vertice_plantillas.png",
+     "fade": 12
+    },
+    {
+     "i": 306,
+     "img": "../screens/vertice_exportar.png",
+     "fade": 12
+    }
+   ],
+   "lights": [
+    [
+     0,
+     1
+    ],
+    [
+     380,
+     1
+    ],
+    [
+     440,
+     0.82
+    ],
+    [
+     600,
+     0.82
+    ],
+    [
+     670,
+     1
+    ]
+   ]
+  },
+  "barber": {
+   "screens": [
+    {
+     "i": 0,
+     "img": "../screens/barber_inicio.jpg"
+    },
+    {
+     "i": 452,
+     "img": "../screens/barber_calendario.jpg",
+     "fade": 14
+    },
+    {
+     "i": 494,
+     "img": "../screens/barber_cobro.jpg",
+     "fade": 14
+    },
+    {
+     "i": 534,
+     "img": "../screens/barber_sellos.jpg",
+     "fade": 14
+    },
+    {
+     "i": 574,
+     "img": "../screens/barber_liquidaciones.jpg",
+     "fade": 14
+    }
+   ],
+   "lights": [
+    [
+     0,
+     0.78
+    ],
+    [
+     350,
+     0.78
+    ],
+    [
+     415,
+     1
+    ]
+   ]
+  }
+ },
+ "keys": [
+  {
+   "i": 0,
+   "aim": {
+    "at": [
+     0.5,
+     0.15,
+     0.1
+    ]
+   },
+   "az": 48,
+   "el": 4,
+   "dist": 2.4,
+   "shift_x": -0.22,
+   "fstop": 5.6
+  },
+  {
+   "i": 50,
+   "aim": {
+    "at": [
+     0.38,
+     0.12,
+     0.1
+    ]
+   },
+   "az": 44,
+   "el": 6,
+   "dist": 1.95,
+   "shift_x": -0.22,
+   "fstop": 6
+  },
+  {
+   "i": 105,
+   "aim": {
+    "mix": [
+     {
+      "s": [
+       0.5,
+       0.5
+      ],
+      "st": "vertice"
+     },
+     {
+      "phone": [
+       0.5,
+       0.5
+      ]
+     },
+     0.3
+    ]
+   },
+   "az": 28,
+   "el": 12,
+   "dist": 1.2,
+   "shift_x": -0.2,
+   "shift_y": -0.05,
+   "fstop": 8
+  },
+  {
+   "i": 150,
+   "aim": {
+    "s": [
+     0.3,
+     0.4
+    ],
+    "st": "vertice"
+   },
+   "az": 26,
+   "el": 6,
+   "dist": 0.43,
+   "shift_x": -0.2,
+   "fstop": 8
+  },
+  {
+   "i": 200,
+   "aim": {
+    "s": [
+     0.27,
+     0.42
+    ],
+    "st": "vertice"
+   },
+   "az": 20,
+   "el": 16,
+   "dist": 0.44,
+   "shift_x": -0.22,
+   "fstop": 8
+  },
+  {
+   "i": 245,
+   "aim": {
+    "s": [
+     0.25,
+     0.38
+    ],
+    "st": "vertice"
+   },
+   "az": 32,
+   "el": 6,
+   "dist": 0.42,
+   "shift_x": -0.2,
+   "fstop": 8
+  },
+  {
+   "i": 290,
+   "aim": {
+    "phone": [
+     0.5,
+     0.45
+    ]
+   },
+   "az": 14,
+   "el": 7,
+   "dist": 0.36,
+   "shift_x": -0.22,
+   "fstop": 6
+  },
+  {
+   "i": 335,
+   "aim": {
+    "mix": [
+     {
+      "s": [
+       0.5,
+       0.5
+      ],
+      "st": "vertice"
+     },
+     {
+      "phone": [
+       0.5,
+       0.5
+      ]
+     },
+     0.35
+    ]
+   },
+   "az": 18,
+   "el": 12,
+   "dist": 1.05,
+   "shift_x": -0.2,
+   "shift_y": -0.04,
+   "fstop": 8
+  },
+  {
+   "i": 380,
+   "aim": {
+    "at": [
+     0.52,
+     0.16,
+     0.08
+    ]
+   },
+   "az": 0,
+   "el": 30,
+   "dist": 2.3,
+   "shift_x": 0,
+   "fstop": 9
+  },
+  {
+   "i": 425,
+   "aim": {
+    "s": [
+     0.5,
+     0.5
+    ],
+    "st": "barber"
+   },
+   "az": 22,
+   "el": 11,
+   "dist": 0.95,
+   "shift_x": -0.2,
+   "shift_y": -0.04,
+   "fstop": 8
+  },
+  {
+   "i": 470,
+   "aim": {
+    "s": [
+     0.3,
+     0.35
+    ],
+    "st": "barber"
+   },
+   "az": 24,
+   "el": 8,
+   "dist": 0.45,
+   "shift_x": -0.2,
+   "fstop": 8
+  },
+  {
+   "i": 510,
+   "aim": {
+    "s": [
+     0.6,
+     0.45
+    ],
+    "st": "barber"
+   },
+   "az": 12,
+   "el": 13,
+   "dist": 0.7,
+   "shift_x": -0.27,
+   "fstop": 8
+  },
+  {
+   "i": 550,
+   "aim": {
+    "s": [
+     0.5,
+     0.5
+    ],
+    "st": "barber"
+   },
+   "az": 30,
+   "el": 6,
+   "dist": 0.64,
+   "shift_x": -0.27,
+   "fstop": 8
+  },
+  {
+   "i": 590,
+   "aim": {
+    "s": [
+     0.5,
+     0.5
+    ],
+    "st": "barber"
+   },
+   "az": 14,
+   "el": 10,
+   "dist": 0.68,
+   "shift_x": -0.26,
+   "fstop": 8,
+   "hold": true
+  },
+  {
+   "i": 660,
+   "aim": {
+    "at": [
+     0.55,
+     0.18,
+     0.1
+    ]
+   },
+   "az": 30,
+   "el": 14,
+   "dist": 3.2,
+   "shift_x": -0.24,
+   "fstop": 7
+  },
+  {
+   "i": 699,
+   "aim": {
+    "at": [
+     0.57,
+     0.18,
+     0.1
+    ]
+   },
+   "az": 28,
+   "el": 14,
+   "dist": 3.35,
+   "shift_x": -0.24,
+   "fstop": 7
+  }
+ ]
+}

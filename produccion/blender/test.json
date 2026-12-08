@@ -1,0 +1,127 @@
+{
+ "frames": 6,
+ "lens": 50,
+ "scene_frame": 820,
+ "stations": {
+  "vertice": {
+   "screens": [
+    {
+     "i": 0,
+     "img": "../screens/vertice_editor.png"
+    }
+   ]
+  },
+  "barber": {
+   "screens": [
+    {
+     "i": 0,
+     "img": "../screens/barber_inicio.jpg"
+    }
+   ]
+  }
+ },
+ "keys": [
+  {
+   "i": 0,
+   "aim": {
+    "at": [
+     0.5,
+     0.15,
+     0.1
+    ]
+   },
+   "az": 48,
+   "el": 4,
+   "dist": 2.4,
+   "shift_x": -0.22,
+   "fstop": 5.6
+  },
+  {
+   "i": 1,
+   "aim": {
+    "mix": [
+     {
+      "s": [
+       0.5,
+       0.5
+      ],
+      "st": "vertice"
+     },
+     {
+      "phone": [
+       0.5,
+       0.5
+      ]
+     },
+     0.3
+    ]
+   },
+   "az": 28,
+   "el": 12,
+   "dist": 1.2,
+   "shift_x": -0.2,
+   "shift_y": -0.05,
+   "fstop": 8
+  },
+  {
+   "i": 2,
+   "aim": {
+    "phone": [
+     0.5,
+     0.45
+    ]
+   },
+   "az": 12,
+   "el": 7,
+   "dist": 0.36,
+   "shift_x": -0.22,
+   "fstop": 6
+  },
+  {
+   "i": 3,
+   "aim": {
+    "at": [
+     0.52,
+     0.16,
+     0.08
+    ]
+   },
+   "az": 0,
+   "el": 30,
+   "dist": 2.3,
+   "shift_x": 0,
+   "fstop": 9
+  },
+  {
+   "i": 4,
+   "aim": {
+    "s": [
+     0.5,
+     0.5
+    ],
+    "st": "barber"
+   },
+   "az": 22,
+   "el": 11,
+   "dist": 0.95,
+   "shift_x": -0.2,
+   "shift_y": -0.04,
+   "fstop": 8
+  },
+  {
+   "i": 5,
+   "aim": {
+    "at": [
+     0.55,
+     0.18,
+     0.1
+    ]
+   },
+   "az": 30,
+   "el": 14,
+   "dist": 3.2,
+   "shift_x": -0.24,
+   "fstop": 7
+  }
+ ]
+}
