@@ -15,8 +15,8 @@ fs.mkdirSync(out, { recursive: true });
     const errors = [];
     page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
     page.on('pageerror', (e) => errors.push(String(e)));
-    await page.goto(url, { waitUntil: 'networkidle' });
-    await page.waitForTimeout(1500);
+    await page.goto(url, { waitUntil: 'load', timeout: 60000 }); // 'networkidle' no llega nunca: la película sigue bajando cuadros
+    await page.waitForTimeout(4000);
     for (const f of frames) {
       await page.evaluate((f) => {
         const root = document.querySelector('[data-film]'), stage = root.querySelector('.film-stage');
